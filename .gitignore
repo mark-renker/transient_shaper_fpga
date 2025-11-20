@@ -1,0 +1,69 @@
+# Vivado Project Files
+*.jou
+*.log
+*.str
+*.xpr
+.cache/
+.hw/
+.ip_user_files/
+.sim/
+.runs/
+.srcs/
+.Xil/
+*.data/
+
+# Generated IP (keep creation scripts only)
+ip/**/component.xml
+ip/**/*.veo
+ip/**/*.vho
+ip/**/*.xci
+ip/**/synth/
+ip/**/sim/
+
+# Simulation Files
+*.vcd
+*.wdb
+*.wcfg
+xsim.dir/
+*.pb
+sim_out
+
+# Implementation Files
+*.bit
+*.bin
+*.mcs
+*.prm
+*.ltx
+*.dcp
+*.rpt
+*.xml
+usage_statistics_webtalk.*
+
+# OS Files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary Files
+*.tmp
+*.bak
+*.backup
+
+# Editor Files
+.vscode/
+.idea/
+*.sublime-*
+
+# Keep source files
+!*.md
+!*.tcl
+!*.xdc
+!*.v
+!*.vh
+!*.vhd
